@@ -1,11 +1,21 @@
-import { useState } from 'react'
-import './App.css'
+import React from "react";
+import { Link } from "react-router-dom";
+import "./App.css";
+import Github from './assets/github.svg'
+import Instagram from './assets/intagram.svg'
+import Google from './assets/google.svg'
+
+
 
 function App() {
-  <div>
+  return (
+    <>
+      <div>
     {/* incio login */}
     <h1>Login</h1>
     <input type="Usuário" />
+    <br />
+    <br />
     <input type="Senha" />
     <checkbox>
       <a href="#"></a>
@@ -16,14 +26,20 @@ function App() {
       {/* inicio logar com */}
       <p>logar com</p>
       <div>
-        <img src="" alt="" />
-        <img src="" alt="" />
-        <img src="" alt="" />
-        <small></small>
+        <img src={Google} alt="google" />
+        <img src={Github} alt="" />
+        <img src={Instagram} alt="" />
+        <small>
+          não tem conta? 
+          <Link to="/cadastro"> Cadastrar</Link>
+        </small>
         {/* fim logar com */}
         </div>
-
-  </div>
+    
+    </div>
+  
+    </>
+  );
 }
 
-export default App
+export default App;
